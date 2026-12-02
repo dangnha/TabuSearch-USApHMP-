@@ -46,9 +46,9 @@ for case in solutions_data:
     })
     
 # Create plot_sol_iter directory if it doesn't exist
-if not os.path.exists('plot_sol_iter'):
-    os.makedirs('plot_sol_iter')
+if not os.path.exists('figures/plot_sol_iter'):
+    os.makedirs('figures/plot_sol_iter')
 
 # Write result to solutions.txt file
-with open('plot_sol_iter/solutions.txt', 'w') as file:
+with open('figures/plot_sol_iter/solutions.txt', 'w') as file:
     file.write(str(result))

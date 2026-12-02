@@ -2,10 +2,10 @@ import pandas as pd
 import numpy as np
 
 # def generate_data_10():
-#     df = pd.read_excel('data\data10x10-54x54.xlsx', sheet_name='10x10', usecols='S:AB')
+#     df = pd.read_excel('../data/TL/data10x10-54x54.xlsx', sheet_name='10x10', usecols='S:AB')
 #     flow_10 = df.iloc[4:14]
     
-#     df = pd.read_excel('data\data10x10-54x54.xlsx', sheet_name='10x10', usecols='E:N')
+#     df = pd.read_excel('../data/TL/data10x10-54x54.xlsx', sheet_name='10x10', usecols='E:N')
 #     coords = df.iloc[1:3].to_numpy()
 
 #     nodes = 10
@@ -36,13 +36,13 @@ import numpy as np
 
 
 def generate_data_54():
-    df = pd.read_excel('data\data10x10-54x54.xlsx', sheet_name='flow', usecols='D:BE')
+    df = pd.read_excel('../data/TL/data10x10-54x54.xlsx', sheet_name='flow', usecols='D:BE')
     flow_54 = df.iloc[3:57]
     
-    df = pd.read_excel('data\data10x10-54x54.xlsx', sheet_name='dist', usecols='E:BF')
+    df = pd.read_excel('../data/TL/data10x10-54x54.xlsx', sheet_name='dist', usecols='E:BF')
     coords = df.iloc[0:2].to_numpy()
 
-    df = pd.read_excel('data\data10x10-54x54.xlsx', sheet_name='flow', usecols='BI')
+    df = pd.read_excel('../data/TL/data10x10-54x54.xlsx', sheet_name='flow', usecols='BI')
     capacity = df.iloc[3:57].to_numpy()
 
     print(capacity)
@@ -74,6 +74,6 @@ def save_data_to_txt_54(filename, nodes, coords, flows, hubs, ksi, delta, alpha,
             f.write(f"{cap[0]:.2f}\n")
         print("Complete")
         
-save_data_to_txt_54(f'data/{nodes}.{hubs}', nodes, coords, flows, hubs, ksi, delta, alpha, beta, capacity)
+save_data_to_txt_54(f'../data/TL/{nodes}.{hubs}', nodes, coords, flows, hubs, ksi, delta, alpha, beta, capacity)
 
 

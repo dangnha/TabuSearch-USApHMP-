@@ -26,11 +26,11 @@ for match in matches:
     plt.yticks(range(0, max(data) + 2, 2))
     # Create folder if it doesn't exist
     import os
-    if not os.path.exists('pareto_iteration_plot'):
-        os.makedirs('pareto_iteration_plot')
+    if not os.path.exists('figures/pareto_iteration_plot'):
+        os.makedirs('figures/pareto_iteration_plot')
     
     # Save the plot
-    plt.savefig(f'pareto_iteration_plot/pareto_iteration_plot_n{n}_p{p}.png')
+    plt.savefig(f'figures/pareto_iteration_plot/pareto_iteration_plot_n{n}_p{p}.png')
     plt.close()
 
 print("Plots have been generated and saved in the 'output' folder.")

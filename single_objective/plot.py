@@ -7,7 +7,7 @@ import os
 
 
 blocks = []
-with open('Solution/solution.txt', 'r') as file:
+with open('solution.txt', 'r') as file:
     lines = file.readlines()
 
     # Temporary variables to store current block's data
@@ -56,7 +56,7 @@ def visualize(blocks):
         coords = initial_coords(len(assignments), len(hubs))
         
         # Create output directory
-        output_folder = f'Solution/Visualize/{len(assignments)}-{len(hubs)}'
+        output_folder = f'visualize/{len(assignments)}-{len(hubs)}'
         os.makedirs(output_folder, exist_ok=True)
         
         for i, (hubs_step, assignments_step) in enumerate(steps):

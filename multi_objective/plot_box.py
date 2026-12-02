@@ -97,11 +97,11 @@ plt.tight_layout()
 plt.subplots_adjust(wspace=0.3, left=0.1, right=0.95, top=0.9, bottom=0.15)
 
 # Create folder if it doesn't exist
-if not os.path.exists('plot_deviation'):
-    os.makedirs('plot_deviation')
+if not os.path.exists('figures/plot_deviation'):
+    os.makedirs('figures/plot_deviation')
 
 # Save the plot with reduced size
-plt.savefig('plot_deviation/deviation.png', dpi=300, bbox_inches='tight')
+plt.savefig('figures/plot_deviation/deviation.png', dpi=300, bbox_inches='tight')
 
 # Close the plot to free up memory
 plt.close()

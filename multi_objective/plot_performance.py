@@ -48,11 +48,11 @@ def plot_performance(cost_data, time_data):
             plt.tight_layout()
             
             # Create folder if it doesn't exist
-            if not os.path.exists('performance_plots'):
-                os.makedirs('performance_plots')
+            if not os.path.exists('figures/performance_plots'):
+                os.makedirs('figures/performance_plots')
             
             # Save the plot
-            plt.savefig(f'performance_plots/performance_{key.replace("=", "_")}.png')
+            plt.savefig(f'figures/performance_plots/performance_{key.replace("=", "_")}.png')
             plt.close()
         else:
             print(f"Warning: Key '{key}' not found in time_data")

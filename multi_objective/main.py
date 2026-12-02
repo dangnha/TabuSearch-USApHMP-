@@ -1,6 +1,6 @@
 import time
-from src.utils import tabu_search, plot_solution, remove_dominated_solutions
-from src.data import initial_parameter
+from utils import tabu_search, plot_solution, remove_dominated_solutions
+from data import initial_parameter
 import numpy as np
 import matplotlib.pyplot as plt
 import os

@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 import os
-from src.data import initial_coords
+from data import initial_coords
 import re
 
 def read_box_plot_data(filename):
@@ -98,7 +98,7 @@ with open('output/pareto.txt', 'r') as file:
 
                 plt.grid(True)
 
-                output_folder = 'pareto_plots_MOTS_NSGAII'
+                output_folder = 'figures/pareto_plots_MOTS_NSGAII'
                 os.makedirs(output_folder, exist_ok=True)
                 filename = f'pareto_plot_n{n}_p{p}.png'
                 filepath = os.path.join(output_folder, filename)

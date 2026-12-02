@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 
-with open('plot_sol_iter/solutions.txt', 'r') as file:
+with open('figures/plot_sol_iter/solutions.txt', 'r') as file:
     data = eval(file.read())
     
 for case in data:
@@ -31,5 +31,5 @@ for case in data:
     plt.grid(True, linestyle='--', alpha=0.7)
     
     # Save the plot
-    plt.savefig(f'plot_sol_iter/solutions_n{n}_p{p}.png')
+    plt.savefig(f'figures/plot_sol_iter/solutions_n{n}_p{p}.png')
     plt.close()

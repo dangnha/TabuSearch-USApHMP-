@@ -1,14 +1,14 @@
 from os import listdir
 from os.path import isfile, join
-from src.utils import parse_input, CalDistance
+from utils import parse_input, CalDistance
 
 DATASET = 'AP'
-INPUT_DIRECTORY = f"./data/"
+INPUT_DIRECTORY = f"../data/TL/"
 files = [join(INPUT_DIRECTORY, f) for f in listdir(INPUT_DIRECTORY) if isfile(join(INPUT_DIRECTORY, f))]
 print(files)
 
 def initial_parameter(file_db):
-    file = files[files.index(f'./data/{file_db}')]
+    file = files[files.index(f'../data/TL/{file_db}')]
 
     n, p, alpha, delta, ksi, coords, weights, beta, capacity_array = parse_input(file, DATASET)
     distances = CalDistance(coords)
@@ -20,7 +20,7 @@ def initial_parameter(file_db):
 # print(distances.shape)
     
 def initial_coords(n, p):
-    file = files[files.index(f'./data/{n}.{p}')]
+    file = files[files.index(f'../data/TL/{n}.{p}')]
     _, _, _, _, _, coords, _, _, _ = parse_input(file, DATASET)
     return coords
 
